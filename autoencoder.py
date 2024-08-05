@@ -1,5 +1,7 @@
 from torch import nn
 import torch
+import utils.transport
+import utils.session
 class AutoEncoder(nn.Module):
 	def __init__(self, input_dim, bottleneck_size, device='cpu'):
 		super(AutoEncoder, self).__init__()
